@@ -35,7 +35,7 @@ builder.Services.AddCors(options =>
     {
         policy.WithOrigins(
                 "http://localhost:5173",
-                "https://quick-cart.wmsys.online"
+                "https://quick-cart.runasp.net"
             ).AllowAnyHeader()
             .AllowAnyMethod()
             .AllowCredentials()
