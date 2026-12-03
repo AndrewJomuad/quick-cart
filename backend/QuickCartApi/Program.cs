@@ -35,7 +35,7 @@ builder.Services.AddCors(options =>
     {
         policy.WithOrigins(
                 "http://localhost:5173",
-                "https://quick-cart.runasp.net"
+                "https://quick-cart-umber-seven.vercel.app"
             ).AllowAnyHeader()
             .AllowAnyMethod()
             .AllowCredentials()
